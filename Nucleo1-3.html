@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid">
+        <div class="left"></div>
+        <div class="back">
+                <form action="" class="formritmo">
+                    <input type="radio" class="button" id="ritmo1" name="ritmo" value="1r"><br>
+                    <input type="radio" class="button" id="ritmo2" name="ritmo" value="2r"><br>
+                    <input type="radio" class="button" id="ritmo3" name="ritmo" value="3r">
+                </form>  
+                <form action="" class="formtono">
+                    <input type="radio" class="button" id="tono1" name="tono" value="1t"><br>
+                    <input type="radio" class="button" id="tono2" name="tono" value="2t"><br>
+                    <input type="radio" class="button" id="tono3" name="tono" value="3t">
+                </form>
+        </div>
+        <div class="right"></div>
+    </div>
+</body>
+<script>
+</script>
+<style>
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .button {
+        width: 50px;
+        height: 30px;
+    }
+    .back {
+        grid-column: 2;
+        grid-row: 2;
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        grid-template-rows: 1fr;
+        background-image: url(media/Frame3Emilia.png);
+        background-repeat: no-repeat;
+        height: 1024px;
+        width: 1440px;
+    }
+
+    .formritmo {
+        grid-column: 4;
+        grid-row: 1;
+        margin-top: 370px;
+        justify-content: space-between;
+    }
+
+    .formtono {
+        grid-column: 7;
+        grid-row: 1;
+        margin-top: 370px;
+        justify-content: space-between;
+    }
+
+    #ritmo1 {
+        margin-left: 20px;
+        margin-top: 0px
+    }
+    #ritmo2 {
+        margin-left: 20px;
+        margin-top: 105px; 
+    }
+    #ritmo3 {
+        margin-left: 20px;
+        margin-top: 100px; 
+    }
+
+    #tono1 {
+        margin-left: 70px;
+        margin-top: 0px
+    }
+    #tono2 {
+        margin-left: 70px;
+        margin-top: 105px; 
+    }
+    #tono3 {
+        margin-left: 70px;
+        margin-top: 100px; 
+    }

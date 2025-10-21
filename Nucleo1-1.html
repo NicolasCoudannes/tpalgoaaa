@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nucleo 1</title>
+</head>
+<body>
+    <div class="grid">
+        <div class="left"></div>
+        <div class="back">
+            <a href="Nucleo1-video.html" class="a1">
+            </a>
+            <a href="Nucleo1-2.html" class="a2">
+            </a>
+        </div>
+        <div class="right"></div>
+    </div>
+</body>
+<style>
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .back {
+        grid-column: 2;
+        grid-row: 2;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 2fr 1fr;
+        background-image: url(media/Frame\ 1Emilia.png);
+        background-repeat: no-repeat;
+        height: 1024px;
+        width: 1440px;
+    }
+    a {
+        height: 100px;
+    }
+    .a1 {
+        margin-top: 170px;
+        grid-column: 1;
+        grid-row: 2;
+        background-color: transparent;
+        border: 0;
+        height: 95px;
+        width: 295px;
+        margin-left: 75px;
+        border-radius: 50px;
+    }
+    .a2 {
+        margin-top: 150px;
+        grid-column: 3;
+        grid-row: 2;
+        background-color: transparent;
+        border: 0;
+        height: 115px;
+        width: 295px;
+        margin-left: 75px;
+        border-radius: 50px;
+    }
+    .a1 :hover {
+        border: 5px red solid;
+    }
+</style>
+</html>

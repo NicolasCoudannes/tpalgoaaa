@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nucleo 1</title>
+</head>
+<body>
+    <div class="grid">
+        <div class="video">
+            <video autoplay id="video"> 
+                <source src="media/IntroNucleo1.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</body>
+<style>
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .video {
+        grid-column: 2;
+        grid-row: 2;
+        height: 1024px;
+        width: 2000px;
+        margin-top: 50px;
+    }
+</style>
+<script>
+    const video = document.getElementById("video")
+    video.addEventListener("ended", () => {
+        window.location.href = "Nucleo1-2.html"; // redirige
+  });
+</script>
+</html>

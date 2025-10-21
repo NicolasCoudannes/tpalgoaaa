@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="globales.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="grid">
+        <div class="left"></div>
+        <div class="back">
+            <button class="button bt1" id="bt1"></button><br>
+            <button class="button bt2" id="bt2"></button><br>
+            <button class="button bt3" id="bt3"></button><br>
+            <button class="button bt4" id="bt4"></button>
+        </div> 
+        <div class="right"></div>
+    </div>
+</body>
+<style>
+    .grid {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: 1fr;
+    }
+    .back {
+        grid-column: 2;
+        grid-row: 2;
+        background-image: url(media/Frame2Emilia.png);
+        background-repeat: no-repeat;
+        height: 1024px;
+        width: 1440px;
+    }
+    .button {
+        width: 1220px;
+        height: 90px;
+        margin-left: 110px;
+        border-radius: 50px;
+        background-color: transparent;
+        border: 0;
+    }
+    .button :hover {
+        border: 5px red solid
+    }
+    .bt1 {
+        margin-top: 320px;
+        height: 100px;
+    }
+    .bt2 {
+        height: 100px;
+        margin-top: 35px;
+    }
+    .bt3 {
+        height: 100px;
+        margin-top: 33px;
+    }
+    .bt4 {
+        height: 100px;
+        margin-top: 33px;
+    }
+</style>
+<script>
+    const bt1 = document.getElementById("bt1");
+    const bt2 = document.getElementById("bt2");
+    const bt3 = document.getElementById("bt3");
+    const bt4 = document.getElementById("bt4");
+
+    bt1.addEventListener("click", () => {
+        window.location.href = "Nucleo1-3.html";
+        elegido = 1;
+    });
+
+    bt2.addEventListener("click", () => {
+        window.location.href = "Nucleo1-3.html";
+        elegido = 2;
+    });
+
+    bt3.addEventListener("click", () => {
+        window.location.href = "Nucleo1-3.html";
+        elegido = 3;
+    });
+
+    bt4.addEventListener("click", () => {
+        window.location.href = "Nucleo1-3.html";
+        elegido = 4;
+    });
+
+</script>
+</html>
